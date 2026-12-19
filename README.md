@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"><img alt="Samarth Sharma: rough notebook sketches into calm, everyday web apps" src="./assets/hero-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"><img alt="Samarth Sharma: crafting interfaces and playing with AI" src="./assets/hero-light.svg" width="100%"></picture>
 
 I build software and AI tools, turning rough ideas from a notebook into web apps people open every day without friction.
 
